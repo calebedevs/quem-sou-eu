@@ -82,7 +82,8 @@ main {
     background-color: rgb(193, 193, 193);
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
     font-family: var(--font-principal);
-    max-width: 1000px;
+    max-width: 500px;
+    max-height: 580px;
     text-align: justify;
     border-radius: 0px 0px 25px 25px;
     text-align: center;
