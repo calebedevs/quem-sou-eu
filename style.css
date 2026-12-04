@@ -1,113 +1,94 @@
 @charset "UTF-8";
 
-@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bebas+Neue&family=Indie+Flower&family=Manrope:wght@200..800&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Audiowide&family=Bebas+Neue&family=Indie+Flower&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Manrope:wght@200..800&family=Redaction+50:ital,wght@0,400;0,700;1,400&family=Roboto:ital,wght@0,100..900;1,100..900&family=Tiny5+Duo:ital,wght@0,100..900;1,100..900&display=swap');
-
-font-face {
-    font-family: 'Bebas Neue', sans-serif;
-}
-
-font-face {
-    font-family: "JetBrains Mono", monospace;
-}
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=JetBrains+Mono:wght@100..800&display=swap');
 
 :root {
-  --font-titulo: 'Bebas Neue', sans-serif;
-  --font-principal: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-  --font-h2: 'JetBrains Mono', monospace;
-
+    --font-titulo: 'Bebas Neue', sans-serif;
+    --font-principal: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    --font-h2: 'JetBrains Mono', monospace;
 }
 
-* {
+*, *::before, *::after {
     margin: 0;
     padding: 0;
-    transition-duration: 1s;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-principal);
 }
 
 header {
-  font-family: var(--font-titulo);
-  color: white;
-  text-shadow: 5px 5px 3px rgba(0, 0, 0, 0.623);
-  background-image: linear-gradient(to bottom, rgb(54, 54, 54), rgb(109, 109, 109));
-  padding: 50px;
-  margin: auto;
-  text-align: center;
+    position: relative;
+    font-family: var(--font-titulo);
+    color: white;
+    text-shadow: 5px 5px 3px rgba(0, 0, 0, 0.623);
+    background-image: linear-gradient(to bottom, rgb(54, 54, 54), rgb(109, 109, 109));
+    padding: 80px 20px 50px;
+    text-align: center;
 }
 
 header h1 {
     display: inline-block;
-    text-decoration: none;
     border-bottom: 5px solid white;
     padding-bottom: 2px;
     line-height: 1.1;
-    font-size: 4em;
+    font-size: clamp(2.5rem, 12vw, 4rem);
 }
 
 nav {
-    display: block;
-    margin-bottom: -35px;
-    margin-left: -35px;
-    max-width: -35px;
-    text-align: justify;
-    padding: 10px;
-    font-family: var(--fonte-padrão);
+    position: absolute;
+    top: 20px;
+    left: 0;
 }
 
 nav a {
-    display: block;
-    margin-top: -140px;
-    margin-left: -28px;
-    margin-right: 373px;
-    max-width: 40px;
-    border-radius: 0px 15px 15px 0px;
+    display: inline-block;
+    border-radius: 0 15px 15px 0;
     box-shadow: 1px 1px 3px rgba(4, 4, 4, 0.456);
     background-color: rgb(52, 52, 52);
     font-family: var(--font-principal);
     text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.748);
     color: white;
     text-decoration: none;
-    padding: 10px;
+    padding: 10px 15px;
     font-weight: bold;
+    transition: color 0.5s;
 }
 
 nav a:hover {
     color: rgba(218, 218, 218, 0.786);
-    padding: 10px;
-    text-decoration: none;
-    font-weight: bold;
-    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.497);
-    transition-duration: 0.5s;
 }
 
 main {
     background-color: rgb(193, 193, 193);
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
-    font-family: var(--font-principal);
-    max-width: 500px;
-    max-height: 580px;
-    text-align: justify;
-    border-radius: 0px 0px 25px 25px;
-    text-align: center;
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
     padding: 20px;
-    margin: auto;
+    border-radius: 0 0 25px 25px;
+}
+
+article {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 20px;
 }
 
 main h2 {
+    width: 100%;
     font-family: var(--font-h2);
     font-size: 1.9em;
     text-align: left;
-    padding-bottom: 8px;
     text-shadow: 2px 1.5px 0px rgba(91, 91, 91, 0.667);
 }
 
-
-p {
-    text-align: justify;
-    margin-right: 275px;
+main p {
+    flex: 1 1 250px;
+    text-align: left;
     text-shadow: 1px 1px 0px rgba(91, 91, 91, 0.667);
-    max-width: 180px;
-    max-height: 200px;
 }
 
 main strong {
@@ -115,12 +96,10 @@ main strong {
 }
 
 main img {
-    display: block;
-    margin: auto;
-    margin-left: 218px;
-    margin-top: -250px;
+    flex: 1 1 200px;
     max-width: 253px;
-    max-height: 253px;
+    height: auto;
+    margin: 0 auto;
     border-radius: 10px;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
 }
