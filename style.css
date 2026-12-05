@@ -104,28 +104,46 @@ main img {
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
 }
 
-main#main2 {
+section {
+    background-color: rgb(193, 193, 193);
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    margin-bottom: 20px;
+    padding: 20px;
+    border-radius: 0 0 25px 25px;
     margin-top: 20px;
     border-radius: 20px;
 }
 
-main#main2 img.img2 {
+section img.img2 {
     margin-top: 10px;
     margin-right: 20px;
     height: 200px;
     width: auto;
 }
 
-main#main2 p#p1{
+section img {
+    flex: 1 1 200px;
+    max-width: 253px;
+    height: auto;
+    margin: 0 auto;
+    border-radius: 10px;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+}
+
+section p#p1{
     margin-top: 10px;
     margin-left: 3px;
 }
 
 a#a1 {
     text-decoration: none;
-    color: blue;
+    color: rgb(92, 92, 92);
 }
 
 a#a1:hover {
     text-decoration: underline;
+    text-shadow: 0px 0px 4px rgba(0, 0, 0, 0.342);
 }
