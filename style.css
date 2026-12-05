@@ -74,7 +74,7 @@ article {
     display: flex;
     flex-wrap: wrap;
     align-items: flex-start;
-    gap: 20px;
+    gap: 10px;
 }
 
 main h2 {
@@ -85,10 +85,10 @@ main h2 {
     text-shadow: 2px 1.5px 0px rgba(91, 91, 91, 0.667);
 }
 
-main p {
+main#main1 p {
     flex: 1 1 250px;
     text-align: left;
-    max-width: 180px;
+    max-width: 160px;
 }
 
 main strong {
@@ -102,4 +102,16 @@ main img {
     margin: 0 auto;
     border-radius: 10px;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+}
+
+main#main2 {
+    margin-top: 20px;
+    border-radius: 20px;
+}
+
+main#main2 img.img2 {
+    margin-top: 10px;
+    margin-right: 20px;
+    height: 200px;
+    width: auto;
 }
