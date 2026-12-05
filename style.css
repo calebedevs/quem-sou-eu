@@ -88,6 +88,7 @@ main h2 {
 main#main1 p {
     flex: 1 1 250px;
     text-align: left;
+    text-align: justify;
 }
 
 main strong {
@@ -135,6 +136,7 @@ section div {
 section p#p1{
     margin-top: 10px;
     margin-left: 3px;
+    text-align: justify;
 }
 
 a#a1 {
