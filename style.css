@@ -115,3 +115,17 @@ main#main2 img.img2 {
     height: 200px;
     width: auto;
 }
+
+main#main2 p#p1{
+    margin-top: 10px;
+    margin-left: 3px;
+}
+
+a#a1 {
+    text-decoration: none;
+    color: blue;
+}
+
+a#a1:hover {
+    text-decoration: underline;
+}
