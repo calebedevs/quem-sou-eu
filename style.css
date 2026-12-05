@@ -116,20 +116,19 @@ section {
     border-radius: 20px;
 }
 
-section img.img2 {
-    margin-top: 10px;
-    margin-right: 20px;
-    height: 200px;
-    width: auto;
-}
-
-section img {
+section div img {
     flex: 1 1 200px;
     max-width: 253px;
     height: auto;
     margin: 0 auto;
+    margin-top: 10px;
     border-radius: 10px;
     box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.623);
+}
+
+section div {
+    display: flex;
+    gap: 20px;
 }
 
 section p#p1{
