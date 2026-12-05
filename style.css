@@ -119,6 +119,7 @@ section {
 section div img {
     flex: 1 1 200px;
     max-width: 253px;
+    min-width: 0px;
     height: auto;
     margin: 0 auto;
     margin-top: 10px;
