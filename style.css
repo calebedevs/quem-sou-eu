@@ -88,7 +88,6 @@ main h2 {
 main#main1 p {
     flex: 1 1 250px;
     text-align: left;
-    max-width: 160px;
 }
 
 main strong {
